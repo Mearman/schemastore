@@ -343,6 +343,29 @@
       "url": "https://arsentev.ai/schemas/agent-run-metrics.json"
     },
     {
+      "name": "Agent Session",
+      "description": "Canonical universal session interchange format for AI coding agents",
+      "fileMatch": ["*.agent-session.json"],
+      "url": "https://raw.githubusercontent.com/ExaDev/agent-session/main/schema/agent-session.schema.json"
+    },
+    {
+      "name": "Agent Session Extension Manifest",
+      "description": "Harness extension manifest for Agent Session documents",
+      "fileMatch": ["*.agent-session-ext.json"],
+      "url": "https://raw.githubusercontent.com/ExaDev/agent-session/main/schema/agent-session-extension.schema.json"
+    },
+    {
+      "name": "agent-shim Configuration",
+      "description": "Portable configuration for agent-shim multi-identity AI agent routing",
+      "fileMatch": [
+        "**/.agent-shim.json",
+        "**/.agent-shim.local.json",
+        "**/.claude-use.json",
+        "**/.claude-use.local.json"
+      ],
+      "url": "https://raw.githubusercontent.com/ExaDev/agent-shim/main/schema/PortableConfig.schema.json"
+    },
+    {
       "name": ".agripparc.json",
       "description": "the Agrippa config file",
       "fileMatch": [".agripparc.json", "agripparc.json"],
@@ -3030,6 +3053,12 @@
       "url": "https://crossly.net/schemas/workflow-v1.json"
     },
     {
+      "name": "Crossmap Crosswalk",
+      "description": "Declarative bidirectional field mapping crosswalk definition",
+      "fileMatch": ["*.crosswalk.json", "*.crossmap.json"],
+      "url": "https://raw.githubusercontent.com/ExaDev/crossmap/main/schemas/crossmap.schema.json"
+    },
+    {
       "name": "crowdin.yml",
       "description": "Crowdin, a crowd-translation platform. Documentation: https://support.crowdin.com/configuration-file/",
       "fileMatch": ["**/crowdin.yml"],
@@ -4913,6 +4942,12 @@
       "description": "Home dashboard configuration file. Documentation: https://github.com/bastienwirtz/homer/blob/main/docs/configuration.md",
       "fileMatch": [],
       "url": "https://raw.githubusercontent.com/bastienwirtz/homer/main/.schema/config-schema.json"
+    },
+    {
+      "name": "hookloom Registry",
+      "description": "Cross-harness lifecycle hook registry configuration for hookloom",
+      "fileMatch": ["**/hookloom/registry.json"],
+      "url": "https://raw.githubusercontent.com/Mearman/hookloom/main/schemas/registry.schema.json"
     },
     {
       "name": "Hosait",
@@ -12617,7 +12652,7 @@
         "**/.agents/permissions.json",
         "**/.agents/permissions.local.json"
       ],
-      "url": "https://raw.githubusercontent.com/Mearman/agent-permissions/main/agent-permissions.schema.json"
+      "url": "https://raw.githubusercontent.com/ExaDev/agent-permissions/main/agent-permissions.schema.json"
     },
     {
       "name": "AgentCore CLI",
